@@ -1,1 +1,1 @@
-Copyright © 2025 All rights reserved | Dockling
+Copyright © 2025 All rights reserved | [Dockling](https://dockling.me)
