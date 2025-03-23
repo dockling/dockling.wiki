@@ -1,4 +1,4 @@
-# Docking -- Next Generation Enterprise Application Integration (EAI)  
+## Docking -- Next Generation Enterprise Application Integration (EAI)  
 
 Docking focuses on seamless connectivity, leveraging cloud services, APIs, and microservices to enhance agility, scalability, and data-driven integration across organizations.  
 
