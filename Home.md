@@ -16,12 +16,3 @@ You can try the Docking application by downloading the [docker-compose.yml](./do
 - **Plugin information:** [https://www.dockling.me/#features-section](https://www.dockling.me/#features-section)  
 - **Plugin Hub:** [https://hub.dockling.me](https://hub.dockling.me)  
 
-## Docking Page Overview  
-### Dashboard Page  
-![Dashboard](dashboard.jpg)  
-
-### Pipeline Page  
-![Pipeline](pipeline.jpg)  
-
-### Adapters/Plugin Page  
-![Adapter](adapters.jpg)  
